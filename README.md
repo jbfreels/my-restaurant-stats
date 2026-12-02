@@ -1,3 +1,5 @@
+no longer works, unfortunately
+
 # my-restaurant-stats
 Show player stats for the Roblox game [My Restaurant](https://www.roblox.com/games/4490140733/x3-My-Restaurant). 
 
